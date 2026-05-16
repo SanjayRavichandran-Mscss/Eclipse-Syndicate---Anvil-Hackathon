@@ -1,0 +1,114 @@
+{
+  "employees": [
+    {
+      "id": "ADMIN001",
+      "name": "Administrator",
+      "email": "admin@gmail.com",
+      "password": "12345678",
+      "designation": "System Administrator",
+      "role": "admin"
+    },
+    {
+      "id": "EMP001",
+      "name": "Sanjay R",
+      "email": "sanjayr@gmail.com",
+      "password": "12345678",
+      "designation": "SDE",
+      "role": "employee",
+      "createdAt": 1778871902214
+    },
+    {
+      "id": "EMP002",
+      "name": "madhan S",
+      "email": "madhans@gmail.com",
+      "password": "12345678",
+      "designation": "FSD",
+      "role": "employee",
+      "createdAt": 1778872279099
+    },
+    {
+      "id": "EMP003",
+      "name": "ragu",
+      "email": "ragu@gmail.com",
+      "password": "12345678",
+      "designation": "designer",
+      "role": "employee",
+      "createdAt": 1778873650889
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TASK001",
+      "title": "Design Login Page",
+      "description": "Create modern login page with authentication",
+      "status": "review",
+      "assigneeId": "ADMIN001",
+      "assigneeName": "Administrator",
+      "assigneeDesignation": "System Administrator",
+      "createdBy": "ADMIN001",
+      "createdAt": 1778871852875,
+      "updatedBy": "ADMIN001",
+      "updatedAt": 1778872339790
+    },
+    {
+      "id": "TASK1778872224696",
+      "title": "to complete frontend phase of the project -A",
+      "description": "to be complete by today (16-05-2026)",
+      "status": "done",
+      "assigneeId": "EMP001",
+      "assigneeName": "Sanjay R",
+      "assigneeDesignation": "SDE",
+      "createdBy": "EMP001",
+      "createdAt": 1778872225013,
+      "updatedBy": "EMP001",
+      "updatedAt": 1778873563726,
+      "updatedByName": "Sanjay R"
+    },
+    {
+      "id": "TASK1778872314319",
+      "title": "to design the backend apis",
+      "description": "by today and reporting to manager",
+      "status": "todo",
+      "assigneeId": "EMP002",
+      "assigneeName": "madhan S",
+      "assigneeDesignation": "FSD",
+      "createdBy": "EMP002",
+      "createdAt": 1778872314327,
+      "updatedBy": "EMP002",
+      "updatedAt": 1778872314327
+    },
+    {
+      "id": "TASK1778873493813",
+      "title": "complete the gym project",
+      "description": "within this week",
+      "status": "todo",
+      "assigneeId": "EMP002",
+      "assigneeName": "madhan S",
+      "assigneeDesignation": "FSD",
+      "createdBy": "EMP002",
+      "createdByName": "madhan S",
+      "createdAt": 1778873493869,
+      "updatedBy": "EMP002",
+      "updatedByName": "madhan S",
+      "updatedAt": 1778873493870
+    },
+    {
+      "id": "TASK1778885465950",
+      "title": "design homepage",
+      "description": "complete within today\n",
+      "status": "review",
+      "assigneeId": "EMP003",
+      "assigneeName": "ragu",
+      "assigneeDesignation": "designer",
+      "createdBy": "EMP003",
+      "createdByName": "ragu",
+      "createdAt": 1778885465998,
+      "updatedBy": "EMP003",
+      "updatedByName": "ragu",
+      "updatedAt": 1778885512732
+    }
+  ],
+  "nextEmployeeId": 4,
+  "nextTaskId": 6,
+  "lastSaved": "2026-05-16T02:16:38.156Z"
+}
